@@ -1,0 +1,76 @@
+*{
+  @import url('https://fonts.googleapis.com/css2?family=Sansation:ital,wght@0,300;0,400;0,700;1,300;1,400;1,700&display=swap');
+}
+
+html, body {
+  height: 100%;
+  margin: 0;
+}
+
+.div-title{
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  margin-bottom: 15px;
+}
+.div-input{
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  padding-bottom: 15px;
+  position: relative;
+  .input-todo{
+    width: 50%;
+  }
+}
+
+.div-input::after {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 80%;
+  border-bottom: 1px solid #ccc;
+}
+
+.response{ 
+  .div-todo{
+    position: relative;
+    padding: 20px 0 15px 15px;
+    display: flex;
+    align-items: center;
+    .div-todo-name{
+      .liTodo{
+        font-size: 25px;
+      }
+    }
+    .inputNewName{
+    }
+    .div-btn{
+      position:absolute;
+      left:40%;
+      /* o que faz a mágica é o transform: translateX(-40%) já que ele tira do elemento a quantidade da porcetagem em relação a X ou Y, 
+      * nesse caso é usado -X, já que será menos a left, mt bom*/
+      /* to realmente impressionado com isso*/
+      transform: translateX(-40%);
+      .image-btn-complete, .image-btn-edit, .image-btn-atualizar{
+        cursor: pointer;
+      }
+      
+    }
+  }
+  .div-todo::after{
+    content: "";
+    position: absolute;
+    bottom: 0;
+    left: 0;            /* ancora no canto esquerdo */
+    width: 50%;
+    display: block;     /* para respeitar width */
+    border-bottom: 1px solid #ccc;  
+  }
+}
+
+
